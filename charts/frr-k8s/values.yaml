@@ -197,7 +197,7 @@ frrk8s:
       # -- The FRR image repository.
       repository: ghcr.io/ricky-rav/frr
       # -- The FRR image tag.
-      tag: master-hidden-disable-v13
+      tag: stable-10.8-hidden-disable-44b653e9e6
       # -- The FRR image pull policy.
       pullPolicy:
     # -- Bind address for FRR metrics.
